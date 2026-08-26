@@ -1,0 +1,152 @@
+.section {
+  padding: 160px 0 80px;
+  background: var(--color-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: clamp(42px, 7vw, 80px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: var(--color-text-secondary);
+  margin-bottom: 60px;
+  line-height: 1.6;
+}
+
+.cta {
+  margin-bottom: 80px;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 48px;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 100px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ctaButton:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(201, 169, 98, 0.3);
+}
+
+.ctaText {
+  letter-spacing: 0.5px;
+}
+
+.ctaArrow {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.ctaButton:hover .ctaArrow {
+  transform: translateX(4px);
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linkLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.link {
+  font-size: 15px;
+  color: var(--color-text);
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: var(--color-accent);
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 80px;
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+}
+
+.copyright {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-bottom: 12px;
+}
+
+.tagline {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 100px 0 60px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .ctaButton {
+    padding: 16px 36px;
+    font-size: 15px;
+  }
+
+  .links {
+    gap: 40px;
+  }
+}
